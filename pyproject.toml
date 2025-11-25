@@ -1,7 +1,7 @@
 [project]
-name = "actividats-dirigides"
+name = "activitats-dirigides"
 version = "0.1.0"
-description = "Add your description here"
+description = "Aputante a clases de activitats dirigides dentro de Eurofitness Estació del Nord"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [

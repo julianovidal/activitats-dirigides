@@ -3,7 +3,7 @@ revision = 3
 requires-python = ">=3.13"
 
 [[package]]
-name = "actividats-dirigides"
+name = "activitats-dirigides"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [

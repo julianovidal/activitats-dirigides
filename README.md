@@ -1,3 +1,3 @@
-# Actividats Dirigides
+# Activitats Dirigides
 
-Aputante a clases de activitat dirigides dentro de Eurofitness Estació del Nord
+Aputante a clases de activitats dirigides dentro de Eurofitness Estació del Nord
